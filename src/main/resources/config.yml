@@ -1,0 +1,155 @@
+notFoundItem: "Энчант не был найден"
+usage: "/topkaEnchants <Энчант> <Ник>"
+spawnWorld: "world_spawn"   # в этом мире чары НЕ работают
+cantBreakShulker: "&6Телепатия &7» &cНельзя ломать шалкеры!"
+stealerKillMessage: "&6Грабитель &7» &fВы получили &6%money%&f монет с игрока!"
+stealerVictimMessage: "&6Грабитель &7» &fВы потеряли &6%money%&f монет!"
+stealerPercent: 50
+
+drill:
+  name: "&6Чародейская книга"
+  lore:
+    - "&7Бур (Копает 3x3)"
+  items:
+    - "NETHERITE_PICKAXE"
+    - "NETHERITE_SHOVEL"
+    - "NETHERITE_AXE"
+    - "DIAMOND_PICKAXE"
+    - "DIAMOND_SHOVEL"
+    - "DIAMOND_AXE"
+    - "IRON_PICKAXE"
+    - "IRON_SHOVEL"
+    - "IRON_AXE"
+    - "GOLDEN_PICKAXE"
+    - "GOLDEN_SHOVEL"
+    - "GOLDEN_AXE"
+    - "STONE_PICKAXE"
+    - "STONE_SHOVEL"
+    - "STONE_AXE"
+    - "WOODEN_PICKAXE"
+    - "WOODEN_SHOVEL"
+    - "WOODEN_AXE"
+
+lightner:
+  name: "&6Чародейская книга"
+  lore:
+    - "&7Светлячок (Подсвечивает игрока при ударе)"
+  items:
+    - "NETHERITE_SWORD"
+    - "NETHERITE_AXE"
+    - "DIAMOND_SWORD"
+    - "DIAMOND_AXE"
+    - "IRON_SWORD"
+    - "IRON_AXE"
+    - "GOLDEN_SWORD"
+    - "GOLDEN_AXE"
+    - "STONE_SWORD"
+    - "STONE_AXE"
+    - "WOODEN_SWORD"
+    - "WOODEN_AXE"
+
+telepation:
+  name: "&6Чародейская книга"
+  lore:
+    - "&7Телепатия (Перемещает сломанные блоки в инвентарь)"
+  items:
+    - "NETHERITE_PICKAXE"
+    - "NETHERITE_SHOVEL"
+    - "NETHERITE_AXE"
+    - "DIAMOND_PICKAXE"
+    - "DIAMOND_SHOVEL"
+    - "DIAMOND_AXE"
+    - "IRON_PICKAXE"
+    - "IRON_SHOVEL"
+    - "IRON_AXE"
+    - "GOLDEN_PICKAXE"
+    - "GOLDEN_SHOVEL"
+    - "GOLDEN_AXE"
+    - "STONE_PICKAXE"
+    - "STONE_SHOVEL"
+    - "STONE_AXE"
+    - "WOODEN_PICKAXE"
+    - "WOODEN_SHOVEL"
+    - "WOODEN_AXE"
+
+woodcutter:
+  name: "&6Чародейская книга"
+  lore:
+    - "&7Лесоруб"
+  items:
+    - "NETHERITE_AXE"
+    - "DIAMOND_AXE"
+    - "IRON_AXE"
+    - "GOLDEN_AXE"
+    - "STONE_AXE"
+    - "WOODEN_AXE"
+
+wisdom:
+  name: "&6Чародейская книга"
+  lore:
+    - "&7Мудрец"
+  items:
+    - "NETHERITE_SWORD"
+    - "NETHERITE_AXE"
+    - "DIAMOND_SWORD"
+    - "DIAMOND_AXE"
+    - "IRON_SWORD"
+    - "IRON_AXE"
+    - "GOLDEN_SWORD"
+    - "GOLDEN_AXE"
+    - "STONE_SWORD"
+    - "STONE_AXE"
+    - "WOODEN_SWORD"
+    - "WOODEN_AXE"
+
+stealer:
+  name: "&6Чародейская книга"
+  lore:
+    - "&7Грабитель (Крадет часть денег убитого игрока)"
+  items:
+    - "NETHERITE_SWORD"
+    - "NETHERITE_AXE"
+    - "DIAMOND_SWORD"
+    - "DIAMOND_AXE"
+    - "IRON_SWORD"
+    - "IRON_AXE"
+    - "GOLDEN_SWORD"
+    - "GOLDEN_AXE"
+    - "STONE_SWORD"
+    - "STONE_AXE"
+    - "WOODEN_SWORD"
+    - "WOODEN_AXE"
+
+autosmelt:
+  name: "&6Чародейская книга"
+  lore:
+    - "&7Автопереплавка (Переплавляет добытое)"
+  items:
+    - "NETHERITE_PICKAXE"
+    - "DIAMOND_PICKAXE"
+    - "IRON_PICKAXE"
+    - "GOLDEN_PICKAXE"
+    - "STONE_PICKAXE"
+    - "WOODEN_PICKAXE"
+    - "NETHERITE_SHOVEL"
+    - "DIAMOND_SHOVEL"
+    - "IRON_SHOVEL"
+    - "GOLDEN_SHOVEL"
+    - "STONE_SHOVEL"
+    - "WOODEN_SHOVEL"
+  # Что переплавлять. Пустой список = всё, что умеет плавить печка.
+  materials:
+    - "RAW_IRON"
+    - "RAW_GOLD"
+    - "RAW_COPPER"
+    - "IRON_ORE"
+    - "DEEPSLATE_IRON_ORE"
+    - "GOLD_ORE"
+    - "DEEPSLATE_GOLD_ORE"
+    - "COPPER_ORE"
+    - "DEEPSLATE_COPPER_ORE"
+    - "NETHER_GOLD_ORE"
+    - "ANCIENT_DEBRIS"
+    - "SAND"
+    - "RED_SAND"
+    
