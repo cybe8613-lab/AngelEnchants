@@ -1,0 +1,18 @@
+name: AngelEnchants
+main: ru.angel.enchants.AngelEnchants
+version: '${project.version}'
+api-version: '1.21'
+description: Кастомные чары (бур, телепатия, лесоруб, автопереплавка и др.)
+softdepend: [Vault, WorldGuard, Essentials]
+commands:
+  angelenchants:
+    description: Выдает книгу чара
+    usage: /<command> <Чар> <Ник>
+    aliases: [topkaEnchants, aenchants]
+permissions:
+  angelenchants.admin:
+    description: Выдача книг
+    default: op
+  topkaEnchants.admin:
+    description: Выдача книг (старое право)
+    default: op
